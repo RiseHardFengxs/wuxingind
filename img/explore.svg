@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 113" role="img" aria-label="WuXing Explore">
+<g fill="#1487AC" transform="translate(19 3) skewX(-12)">
+<path d="M1 29H17L24 68L39 32H52L61 68L73 29H89L68 88H52L43 53L29 88H13Z"/>
+<path d="M90 44H104V70Q104 78 112 77Q123 77 123 65V44H137V87H124V82Q118 89 105 88Q90 87 90 72Z"/>
+<path d="M137 29H157L171 48L182 29H197L180 58L201 87H182L168 67L149 87H132L159 57Z"/>
+<path d="M201 44H215V87H201Z"/><circle cx="209" cy="33" r="6"/>
+<path d="M222 44H235V50Q240 42 253 43Q268 44 268 59V87H254V63Q254 55 246 55Q236 55 236 67V87H222Z"/>
+<path fill-rule="evenodd" d="M305 44H319V83Q319 107 292 107Q279 107 272 102L277 92Q285 96 293 96Q305 96 305 86V81Q299 87 290 87Q271 87 271 65Q271 43 291 43Q301 43 305 49ZM285 65A10 11 0 1 0 305 65A10 11 0 1 0 285 65Z" transform="translate(-3)"/>
+<path d="M25 99Q75 84 149 94Q79 92 25 99Z"/>
+</g><text x="206" y="20" font-size="23" font-weight="bold" font-style="italic" font-family="Georgia,serif" fill="#64BBD3">Explore</text></svg>
